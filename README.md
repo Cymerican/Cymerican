@@ -4,8 +4,8 @@ Computer Science graduate from **Mississippi State University**, pursuing an **M
 
 I like building things from the ground up, from a programming language interpreter to operating system simulators, and I'm interested in the space where technology and business meet.
 
-- 💼 IT Intern at **The Dutch Group**: onboarding, help desk, and Windows 11 deployment
-- 🏢 Housing Operations Intern at **Trinity Property Consultants**
+- 💼 Completed an IT Internship at **The Dutch Group**: onboarding, help desk, and Windows 11 deployment
+- 🏢 Completed a Housing Operations Internship at **Trinity Property Consultants**
 - 🛡️ Member of the MSU Cyber Club, solving capture-the-flag challenges
 - 🏃 NCAA Division I Track & Field at Mississippi State (SEC)
 
